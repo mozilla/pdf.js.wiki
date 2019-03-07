@@ -8,7 +8,6 @@ The PDF.js wiki contains relevant pages about setting up PDF.js, contributing to
 + Determining which commit caused a regression: [Bisecting a regression](wiki/Bisecting-a-Regression)
 + Setting up PDF.js for usage in websites: [Setup PDF.js in a website](wiki/Setup-pdf.js-in-a-website)
 + Options for the PDF.js viewer: [Viewer options](wiki/Viewer-options)
-+ Bug triage and engineering meetings: [Weekly public meetings](wiki/Weekly-Public-Meetings)
 + Interesting user projects: [Gallery of user projects and modifications](wiki/Gallery-of-user-projects-and-modifications)
 + Publications, presentations and learning material: [Learning resources](wiki/Additional-Learning-Resources)
 
