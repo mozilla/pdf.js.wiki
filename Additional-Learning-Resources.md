@@ -32,7 +32,7 @@ The PDF specification:
 + https://www.adobe.com/devnet/acrobat/pdfs/PDF32000_2008.pdf
 
 Presentations:
-+ http://labs.appligent.com/files/2013/03/recognizing_malformed_pdf_f.pdf
++ https://labs.appligent.com/files/2013/03/recognizing_malformed_pdf_f.pdf
 
 ## Examples
 
@@ -42,5 +42,5 @@ Presentations:
 ## Related projects
 
 Open source projects:
-+ http://poppler.freedesktop.org/
-+ http://www.mupdf.com/
++ https://poppler.freedesktop.org
++ https://www.mupdf.com
