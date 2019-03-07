@@ -1,6 +1,6 @@
 This page describes the features that are required for a web browser to have PDF.js function properly. Some of the features are critical and do not let PDF.js function properly if they are not supported or disabled. Some of them can be emulated if absent (e.g. in the [compatibility.js](https://github.com/mozilla/pdf.js/blob/master/web/compatibility.js) file), however the performance and memory usage of PDF.js will be worse than when the feature is present.
 
-The required feature tests can be run at http://mozilla.github.com/pdf.js/features/
+The required feature tests can be run at https://mozilla.github.com/pdf.js/features/
 
 ## <a name="canvas"></a>CANVAS element is present
 
