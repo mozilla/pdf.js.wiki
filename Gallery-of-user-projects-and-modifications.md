@@ -8,7 +8,7 @@
 + [Plone integration](https://github.com/collective/collective.pdfjs)
 
 ### Cool projects
-+ [Hhangular[(https://hhangular.hhdev.fr/en-US/main), Angular components using PDF.js
++ [Hhangular](https://hhangular.hhdev.fr/en-US/main), Angular components using PDF.js
 + [Polar Bookshelf](https://github.com/burtonator/polar-bookshelf), incremental reading for PDF files
 + [LaTeX Base](https://latexbase.com)
 + [Touch Reader with Storage](https://github.com/digitarald/pdf-reader.js) (@digitarald)
