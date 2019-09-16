@@ -6,6 +6,7 @@
 + [PDF Viewer Panel for the Sencha Touch 2 Framework](https://github.com/SunboX/st2_pdf_panel) (@sonnenkiste)
 + [Alfresco Share add-on component](https://share-extras.github.io/addons/media-viewers)
 + [Plone integration](https://github.com/collective/collective.pdfjs)
++ [Vue integration](https://jsfiddle.net/simonepozzobon/nsq4u2y5/35)
 
 ### Cool projects
 + [Hhangular](https://hhangular.hhdev.fr/en-US/main), Angular components using PDF.js
