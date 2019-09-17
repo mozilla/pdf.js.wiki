@@ -7,6 +7,7 @@
 + [Alfresco Share add-on component](https://share-extras.github.io/addons/media-viewers)
 + [Plone integration](https://github.com/collective/collective.pdfjs)
 + [Vue integration](https://jsfiddle.net/simonepozzobon/nsq4u2y5/35)
++ [Flipbook reading mode](https://github.com/RaffaeleMorganti/pdf-viewer)
 
 ### Cool projects
 + [Hhangular](https://hhangular.hhdev.fr/en-US/main), Angular components using PDF.js
