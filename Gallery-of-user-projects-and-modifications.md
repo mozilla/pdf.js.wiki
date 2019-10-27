@@ -10,6 +10,7 @@
 + [Flipbook reading mode](https://github.com/RaffaeleMorganti/pdf-viewer)
 
 ### Cool projects
++ [ngx-extended-pdf-viewer](https://github.com/stephanrauh/ngx-extended-pdf-viewer), PDF.js integration for Angular
 + [Hhangular](https://hhangular.hhdev.fr/en-US/main), Angular components using PDF.js
 + [Polar Bookshelf](https://github.com/burtonator/polar-bookshelf), incremental reading for PDF files
 + [LaTeX Base](https://latexbase.com)
