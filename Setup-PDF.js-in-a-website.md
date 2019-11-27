@@ -53,4 +53,4 @@ When the source code of PDF.js changes, the [online demo](http://mozilla.github.
 Similar to the official releases, we ask you to re-skin it or build upon it before deploying it.
 
 ## Build PDF.js from source
-After cloning PDF.js, you can build PDF.js from source by running the `gulp generic` coomand. This will create the built PDF.js in the `build` folder.
+After cloning PDF.js, you can build PDF.js from source by running the `gulp generic` command. This will create the built PDF.js in the `build` folder.
