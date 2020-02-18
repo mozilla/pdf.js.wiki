@@ -3,7 +3,7 @@ The default viewer is built on the display layer and is the UI for PDF viewer in
 ### Initialization promise
 For custom deployments it is often useful to know when the viewer is fully initialized. Previously this was possible by listening to the `localized` event, but since pull request [#11607](https://github.com/mozilla/pdf.js/pull/11607) there is a simpler way:
 
-```
+```javascript
 document.addEventListener("webviewerloaded", function() {
   PDFViewerApplication.initializedPromise.then(function() {
     // The viewer has now been initialized.
