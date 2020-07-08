@@ -7,7 +7,7 @@ The PDF.js wiki contains relevant pages about setting up PDF.js, contributing to
 + Debugging tips and enabling debugging tools: [Debugging PDF.js](wiki/Debugging-PDF.js)
 + Determining which commit caused a regression: [Bisecting a regression](wiki/Bisecting-a-Regression)
 + Setting up PDF.js for usage in websites: [Setup PDF.js in a website](wiki/Setup-pdf.js-in-a-website)
-+ Tips for using the viewer in a custom deployment: [Third party viewer usage](wiki/Third-party-viewer-usage)
++ Using the viewer in a custom deployment: [Third party viewer usage](wiki/Third-party-viewer-usage)
 + Options for the PDF.js viewer: [Viewer options](wiki/Viewer-options)
 + Interesting user projects: [Gallery of user projects and modifications](wiki/Gallery-of-user-projects-and-modifications)
 + Publications, presentations and learning material: [Learning resources](wiki/Additional-Learning-Resources)
