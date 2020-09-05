@@ -36,7 +36,7 @@ From version 2.4.456 on we produce a non-translated/non-polyfilled build for mod
 
 The objective is to support all HTML5 compliant browsers, but since feature support varies per browser/version our support for all PDF features varies as well. Find the list of features needed for PDF.js to properly work and browser tests for those features at [[Required Browser Features]]. In general, the support is below. If no version is indicated, then the latest desktop/mobile versions are intended.
 
-While the library and the default viewer should still work in IE 11/Edge (non-Chromium-based) for the time being, some functionality/features may not be available and the performance will be worse compared to modern browsers. Going forward, only bugs which *completely* prevent the library and/or the default viewer from running will be accepted.
+While the library and the default viewer should still work in IE 11/Edge (non-Chromium-based) for the time being, some functionality/features may not be available and the performance will be worse compared to modern browsers. However, this support will be dropped after stable version 2.6.347.
 
 <table>
   <tr><th>Browser</th><th>Supported</th><th>Automated testing</th><th>Notes</th></tr>
