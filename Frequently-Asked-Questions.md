@@ -80,18 +80,6 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td>None</td>
     <td>Too many features are missing to be supported.</td>
   </tr>
-  <tr>
-    <td>Safari 9 and below</td>
-    <td>No</td>
-    <td>None</td>
-    <td>Too many features are missing to be supported.</td>
-  </tr>
-  <tr>
-    <td>Android 4 and below</td>
-    <td>No</td>
-    <td>None</td>
-    <td>Too many features are missing to be supported.</td>
-  </tr>
 </table>
 
 <a name="faq-extensions"></a>
