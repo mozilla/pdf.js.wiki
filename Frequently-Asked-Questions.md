@@ -66,13 +66,13 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td>Safari 11.1+</td>
     <td>Mostly</td>
     <td>None</td>
-    <td>Some missing features/defects have been reported, but no problems in general. For mobile only iOS 10 and higher are supported.</td>
+    <td>Some missing features/defects have been reported, but no problems in general.</td>
   </tr>
   <tr>
     <td>IE/Edge (not Chromium-based)</td>
     <td>No</td>
     <td>None</td>
-    <td>Too many missing features to be supported. Support was dropped after stable version 2.6.347.</td>
+    <td>Too many missing features to be supported.</td>
   </tr>
 </table>
 
