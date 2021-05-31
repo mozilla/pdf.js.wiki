@@ -26,7 +26,7 @@ PDF.js uses a Linux and a Windows bot. The Linux bot runs Ubuntu 12.04.4 LTS wit
 - `fonts-ipafont-gothic`
 - `fonts-unfonts-core`
 
-The bots run Node.js 10.14.1 and Gulp 2.0.1 with Gulp CLI 3.9.1.
+The bots run Node.js LTS 14.17.0 and Gulp 2.0.1 with Gulp CLI 3.9.1.
 
 Setup
 -----
