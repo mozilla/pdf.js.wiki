@@ -183,7 +183,7 @@ The demo viewer creates, renders, and holds canvases only for visible pages to r
 <a name="backends"></a>
 ## There are two back-ends, canvas and SVG. Which one should I use?
 
-You should use the default, which is the canvas back-end, since it is stable and supported. The SVG back-end is experimental and is not feature complete. The advantage of the SVG back-end is rendering quality, but the disadvantage is that it's currently slower than the canvas back-end.
+You should use the default, which is the canvas back-end, since it is stable and supported. The SVG back-end is *experimental* and is not feature complete. The advantage of the SVG back-end is rendering quality, but the disadvantage is that it's both slower and uses more memory than the canvas back-end.
 
 <a name="range"></a>
 ## PDF.js is fetching the entire PDF file from a server. Can it fetch only the required portions for rendering?
