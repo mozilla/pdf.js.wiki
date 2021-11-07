@@ -8,7 +8,7 @@
 + [Plone integration](https://github.com/collective/collective.pdfjs)
 + [Vue integration](https://jsfiddle.net/simonepozzobon/nsq4u2y5/35)
 + [Flipbook reading mode](https://github.com/RaffaeleMorganti/pdf-viewer)
-+ [Reader mode add-on](https://github.com/shivaprsd/doq)
++ [doq reader mode add-on](https://github.com/shivaprsd/doq)
 
 ### Cool projects
 + [ngx-extended-pdf-viewer](https://github.com/stephanrauh/ngx-extended-pdf-viewer), PDF.js integration for Angular
