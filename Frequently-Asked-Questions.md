@@ -46,7 +46,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td></td>
   </tr>
   <tr>
-    <td>Chrome 68+</td>
+    <td>Chrome 73+</td>
     <td>Yes</td>
     <td>Windows/Linux</td>
     <td></td>
@@ -64,7 +64,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td></td>
   </tr>
   <tr>
-    <td>Safari 11.1+</td>
+    <td>Safari 12.1+</td>
     <td>Mostly</td>
     <td>None</td>
     <td>Some missing features/defects have been reported, but no problems in general.</td>
