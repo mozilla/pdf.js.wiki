@@ -64,7 +64,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td></td>
   </tr>
   <tr>
-    <td>Safari 13+</td>
+    <td>Safari 13.1+</td>
     <td>Mostly</td>
     <td>None</td>
     <td>Some missing features/defects have been reported, but no problems in general.</td>
