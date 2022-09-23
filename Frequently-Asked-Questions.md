@@ -1,6 +1,6 @@
 * [Can I specify a different PDF in the default viewer?](#file)
 * [Can I load a PDF from another server (cross domain request)?](#faq-xhr)
-* [Which browsers are supported?](#faq-support)
+* [Which browsers/environments are supported?](#faq-support)
 * [Which browsers have extensions (and where can I find install procedures)?](#faq-extensions)
 * [Reasons for the Error: `The API version "a.b.c" does not match the Worker version "x.y.z"`?](#version-mismatch)
 * [I know JavaScript and want to contribute to the project. How do I start?](#faq-contrib)
