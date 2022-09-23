@@ -79,7 +79,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td>Edge</td>
     <td>Yes</td>
     <td>None</td>
-    <td>Only the Chromium-based version is supported.</td>
+    <td>Only the Chromium-based version.</td>
   </tr>
   <tr>
     <td>Safari 14+</td>
