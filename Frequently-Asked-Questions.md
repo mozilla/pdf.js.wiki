@@ -63,7 +63,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td></td>
   </tr>
   <tr>
-    <td>Chrome 85+</td>
+    <td>Chrome 87+</td>
     <td>Yes</td>
     <td>None</td>
     <td></td>
@@ -81,7 +81,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td>Only the Chromium-based version.</td>
   </tr>
   <tr>
-    <td>Safari 14+</td>
+    <td>Safari 14.1+</td>
     <td>Mostly</td>
     <td>None</td>
     <td>Some missing features/defects have been reported, but no problems in general.</td>
