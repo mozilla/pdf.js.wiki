@@ -34,7 +34,7 @@ Not by default, but it is possible.  PDF.js runs with the same permissions as an
 ## Which browsers/environments are supported?
 By default we produce a non-translated/non-polyfilled build, intended for *the latest* browsers. However, we also provide a translated/polyfilled build for older browsers in a separate bundle (with a `legacy` suffix).
 
-The objective is to support all HTML5 compliant browsers, but since feature support varies per browser/version our support for all PDF features varies as well. In general, the support is listed below. If no version is indicated, then *the latest* desktop/mobile versions are implied.
+The objective is to support all HTML5 compliant browsers, but since feature support varies per browser/version our support for all PDF features varies as well. If no version is indicated, then *the latest* desktop/mobile versions are implied.
 
 ### Modern build
 <table>
