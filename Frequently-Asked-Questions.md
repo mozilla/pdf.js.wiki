@@ -133,7 +133,7 @@ User interface buttons or <kbd>ctrl</kbd> + mouse wheel can be used to change th
 * **Restore normal zoom:** <kbd>ctrl</kbd> + <kbd>0</kbd>
 * **Rotate the document clockwise:** <kbd>r</kbd>
 * **Rotate the document counterclockwise:** <kbd>shift</kbd> + <kbd>r</kbd>
-* **Activate presentation mode:** <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>p</kbd> (does not work in IE11)
+* **Activate presentation mode:** <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>p</kbd>
 * **Enable the hand tool:** <kbd>h</kbd>
 * **Enable the text selection tool:** <kbd>s</kbd>
 * **Move focus to the 'go to page' box:** <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>g</kbd>
