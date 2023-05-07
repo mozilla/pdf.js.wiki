@@ -87,7 +87,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td>Some missing features/defects have been reported, but no problems in general.</td>
   </tr>
   <tr>
-    <td>Node.js 16+</td>
+    <td>Node.js 18+</td>
     <td>Mostly</td>
     <td>Limited</td>
     <td>Some missing features, but no problems in general.</td>
