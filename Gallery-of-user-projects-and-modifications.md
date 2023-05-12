@@ -31,6 +31,7 @@
 + [ckanext-pdfview](https://github.com/ckan/ckanext-pdfview) The PDF viewer of [CKAN](http://ckan.org) - the technology behind hundreds of data portals like [data.gov](http://data.gov) and [data.gov.uk](http:/data.gov.uk), uses pdf.js.
 + [Ignite Player](https://github.com/clkao/ignite) pdf.js-based ignite talk presentation player, from local files or dropbox.
 + [Word Lookup](https://github.com/samurdhilbk/pdf.js), a fork of PDF.js with a feature where the user selects a word and presses a shortcut key to bring up its meaning within the viewer.
++ [Orion browser integration](https://blog.kagi.com/orion-new-features), a WebKit-based browser that ships PDF.js.
 
 ### Current Deployments
 
