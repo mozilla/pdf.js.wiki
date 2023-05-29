@@ -18,7 +18,7 @@ While we use GitHub Actions for linting and running (a selection of) unit tests,
 Characteristics
 ---------------
 
-PDF.js uses a Linux and a Windows bot. The Linux bot runs Ubuntu 12.04.4 LTS with Xvfb, whereas the Windows bot runs Windows Server Datacenter 2016. The Linux bot has a few additional font packages to improve font rendering:
+PDF.js uses a Linux and a Windows bot that both run Node.js 18.16.0 LTS. The Linux bot has a few additional font packages to improve font rendering:
 
 - `latex-cjk-all`
 - `xfonts-wqy`
@@ -27,8 +27,6 @@ PDF.js uses a Linux and a Windows bot. The Linux bot runs Ubuntu 12.04.4 LTS wit
 - `fonts-ipafont-mincho`
 - `fonts-ipafont-gothic`
 - `fonts-unfonts-core`
-
-The bots run Node.js 18.16.0 LTS.
 
 Setup
 -----
