@@ -13,7 +13,7 @@ Install the PDF.js dependency in your project:
 
     npm install pdfjs-dist --save
 
-You can find a usage example at https://github.com/mozilla/pdf.js/blob/master/examples/node/getinfo.js.
+You can find a usage example at https://github.com/mozilla/pdf.js/blob/master/examples/node/getinfo.mjs.
 
 #### Webpack
 
