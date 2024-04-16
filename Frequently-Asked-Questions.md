@@ -81,7 +81,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td>Only the Chromium-based version.</td>
   </tr>
   <tr>
-    <td>Safari 15.4+</td>
+    <td>Safari 16.4+</td>
     <td>Mostly</td>
     <td>None</td>
     <td>Some missing features/defects have been reported, but no problems in general.</td>
