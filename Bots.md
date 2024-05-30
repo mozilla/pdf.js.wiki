@@ -30,4 +30,4 @@ PDF.js uses a Linux and a Windows bot that both run Node.js 20.14.0 LTS. The Lin
 
 Setup
 -----
-[Windows](https://github.com/mozilla/pdf.js/wiki/Windows-Bot-Setup)
+[Windows](https://github.com/mozilla/pdf.js/wiki/Windows-Bot-Setup) (outdated, but kept for reference)
