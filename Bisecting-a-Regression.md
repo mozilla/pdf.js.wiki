@@ -9,7 +9,7 @@ The minimum requirements are Git and Node.js.
 
 ### Using Node.js
 - Run `cd pdf.js`.
-- Run `gulp server`.
+- Run `npx gulp server`.
 - Open a browser and visit `http://localhost:8080/web/viewer.html`.
 
 ### Using another server
