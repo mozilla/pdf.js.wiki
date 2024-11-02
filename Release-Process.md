@@ -10,3 +10,4 @@
 1. Update `pdfjs.config`:
     1. Bump the stable version number.
     1. Bump the major/minor version number of the `versionPrefix` and set the `baseVersion` to the commit ID of the merge commit (only if necessary).
+1. Inform about the new release in the Matrix channel.
