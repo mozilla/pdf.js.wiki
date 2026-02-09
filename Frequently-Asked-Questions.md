@@ -63,7 +63,7 @@ The objective is to support all HTML5 compliant browsers, but since feature supp
     <td></td>
   </tr>
   <tr>
-    <td>Chrome 110+</td>
+    <td>Chrome 118+</td>
     <td>Yes</td>
     <td>None</td>
     <td></td>
